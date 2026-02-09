@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rossa — ювелирный магазин</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#home" aria-label="Rossa">
+        <span class="brand__badge">Rossa</span>
+      </a>
+
+      <nav class="nav" aria-label="Главное меню">
+        <a class="nav__link" href="#about">О нас</a>
+        <a class="nav__link" href="#delivery">Оплата и доставка</a>
+        <a class="nav__link" href="#catalog">Каталог</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="actions">
+        <label class="search" aria-label="Поиск">
+          <input id="searchInput" type="search" placeholder="Поиск" />
+        </label>
+
+        <button class="iconbtn" id="favBtn" type="button" title="Избранное" aria-haspopup="dialog">
+          ♥
+        </button>
+        <button class="btn btn--ghost" id="loginBtn" type="button" aria-haspopup="dialog">
+          Вход
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <h1>Вы достойны лучшего</h1>
+          <p>Новые золотые кольца</p>
+          <a class="btn btn--primary" href="#catalog">Смотреть в каталоге</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Самые популярные товары</h2>
+        <div class="grid" id="popularGrid" aria-label="Популярные товары"></div>
+        <div class="center">
+          <a class="btn btn--outline" href="#catalog">Смотреть ещё</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section id="catalog" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Категория товаров</h2>
+          <div class="chips" role="tablist" aria-label="Фильтр категорий">
+            <button class="chip is-active" type="button" data-filter="all">Все</button>
+            <button class="chip" type="button" data-filter="watches">Часы</button>
+            <button class="chip" type="button" data-filter="rings">Кольца</button>
+            <button class="chip" type="button" data-filter="earrings">Серьги</button>
+            <button class="chip" type="button" data-filter="necklaces">Кулоны</button>
+          </div>
+        </div>
+
+        <div class="grid" id="catalogGrid" aria-label="Каталог"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container prose">
+        <h2 class="section__title">О компании</h2>
+        <p>
+          ROSSA — интернет-магазин украшений. Здесь можно разместить текст из твоего макета:
+          краткое описание, ценности, преимущества и причины выбрать магазин.
+        </p>
+        <ol>
+          <li>Эксклюзивные и современные украшения</li>
+          <li>Качество материалов и мастерства</li>
+          <li>Индивидуальные заказы и консультации</li>
+          <li>Удобный онлайн-шопинг и акции</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- DELIVERY -->
+    <section id="delivery" class="section section--alt">
+      <div class="container prose">
+        <h2 class="section__title">Оплата и доставка</h2>
+        <h3>Доставка</h3>
+        <p>Доставка может выполняться курьером. Добавь свои реальные условия, сроки и регионы.</p>
+        <h3>Оплата</h3>
+        <ul>
+          <li>Наличными курьеру</li>
+          <li>Перевод на расчётный счёт</li>
+          <li>Картой (Visa / MasterCard / Humo)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts" class="section">
+      <div class="container">
+        <h2 class="section__title">Контакты</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Адрес</h3>
+            <p>г. Ташкент, … (укажи адрес)</p>
+          </div>
+          <div class="card">
+            <h3>Телефоны</h3>
+            <p>+998 (__) ___-__-__</p>
+            <p>+998 (__) ___-__-__</p>
+          </div>
+          <div class="card">
+            <h3>E-mail</h3>
+            <p>example@mail.com</p>
+          </div>
+          <div class="card">
+            <h3>Мы в соцсетях</h3>
+            <div class="social">
+              <a href="#" aria-label="Instagram">Instagram</a>
+              <a href="#" aria-label="Telegram">Telegram</a>
+              <a href="#" aria-label="Facebook">Facebook</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="brand__badge brand__badge--footer">Rossa</div>
+        <div class="footer__links">
+          <a href="#about">О нас</a>
+          <a href="#catalog">Каталог</a>
+          <a href="#delivery">Оплата и доставка</a>
+        </div>
+      </div>
+
+      <div class="footer__meta">
+        <div class="muted">Адрес: г. Ташкент, …</div>
+        <div class="muted">Тел.: +998 (__) ___-__-__</div>
+        <div class="muted">E-mail: example@mail.com</div>
+      </div>
+
+      <div class="footer__right">
+        <div class="muted">Мы в соцсетях</div>
+        <div class="social">
+          <a href="#">IG</a><a href="#">TG</a><a href="#">FB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRODUCT MODAL -->
+  <dialog class="dialog" id="productDialog" aria-label="Карточка товара">
+    <form method="dialog" class="dialog__panel">
+      <button class="dialog__close" aria-label="Закрыть">×</button>
+      <div class="product">
+        <div class="product__img" id="productImg" aria-hidden="true"></div>
+        <div class="product__info">
+          <div class="product__title" id="productTitle">Название</div>
+          <div class="product__price" id="productPrice">0 UZS</div>
+
+          <div class="product__actions">
+            <button class="btn btn--primary" id="buyBtn" type="button">Купить</button>
+            <button class="btn btn--outline" id="toFavBtn" type="button">В избранное</button>
+          </div>
+
+          <details class="details" open>
+            <summary>Характеристики</summary>
+            <div class="table">
+              <div class="row"><span>Материал</span><span>Золото</span></div>
+              <div class="row"><span>Размер</span><span>15 / 15.5</span></div>
+              <div class="row"><span>Бренд</span><span>—</span></div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- LOGIN MODAL -->
+  <dialog class="dialog" id="loginDialog" aria-label="Вход и регистрация">
+    <form method="dialog" class="dialog__panel dialog__panel--small">
+      <button class="dialog__close" aria-label="Закрыть">×</button>
+      <h3>Вход и регистрация</h3>
+      <p class="muted">Мы отправим SMS с кодом подтверждения.</p>
+
+      <label class="field">
+        <span>Телефон</span>
+        <input type="tel" placeholder="+998 __ ___ __ __" />
+      </label>
+
+      <button class="btn btn--primary" type="button">Получить код</button>
+      <button class="btn btn--ghost" type="button" id="backHomeBtn">Вернуться на главную</button>
+    </form>
+  </dialog>
+
+  <!-- FAVORITES DRAWER -->
+  <dialog class="dialog" id="favDialog" aria-label="Избранное">
+    <form method="dialog" class="dialog__panel">
+      <button class="dialog__close" aria-label="Закрыть">×</button>
+      <h3>Избранное</h3>
+      <div class="grid grid--compact" id="favGrid" aria-label="Список избранного"></div>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
